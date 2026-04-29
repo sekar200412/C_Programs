@@ -1,0 +1,406 @@
+// 1. Hello World
+#include <stdio.h>
+int main() {
+    printf("Hello World");
+    return 0;
+}
+// 2. Multiple lines using single printf
+#include <stdio.h>
+int main() {
+    printf("Name: sekar\nAddress: Chennai\nPincode: 600001");
+    return 0;
+}
+// 3. Single line using multiple printf
+#include <stdio.h>
+int main() {
+    printf("Business ");
+    printf("Address ");
+    printf("Chennai");
+    return 0;
+}
+// 4. Add two numbers
+#include <stdio.h>
+int main() {
+    int a = 10, b = 5;
+    printf("%d", a + b);
+    return 0;
+}
+// 5. Subtract two numbers
+#include <stdio.h>
+int main() {
+    int a = 10, b = 5;
+    printf("%d", a - b);
+    return 0;
+}
+// 6. Multiply two numbers
+#include <stdio.h>
+int main() {
+    int a = 10, b = 5;
+    printf("%d", a * b);
+    return 0;
+}
+// 7. Divide two numbers
+#include <stdio.h>
+int main() {
+    int a = 10, b = 5;
+    printf("%d", a / b);
+    return 0;
+}
+// 8. Add two numbers (runtime)
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+    printf("%d", a + b);
+    return 0;
+}
+// 9. Subtract two numbers (runtime)
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+    printf("%d", a - b);
+    return 0;
+}
+// 10. Multiply two numbers (runtime)
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+    printf("%d", a * b);
+    return 0;
+}
+// 11. Divide two numbers (runtime)
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+    if(b != 0)
+        printf("%d", a / b);
+    return 0;
+}
+// 12. Area of square
+#include <stdio.h>
+int main() {
+    int a;
+    scanf("%d", &a);
+    printf("%d", a * a);
+    return 0;
+}
+// 13. Area of rectangle
+#include <stdio.h>
+int main() {
+    int l, b;
+    scanf("%d %d", &l, &b);
+    printf("%d", l * b);
+    return 0;
+}
+// 14. Area of circle
+#include <stdio.h>
+int main() {
+    float r;
+    scanf("%f", &r);
+    printf("%.2f", 3.14 * r * r);
+    return 0;
+}
+// 15. Area of triangle
+#include <stdio.h>
+int main() {
+    float b, h;
+    scanf("%f %f", &b, &h);
+    printf("%.2f", 0.5 * b * h);
+    return 0;
+}
+// 16. Swap using third variable
+#include <stdio.h>
+int main() {
+    int a, b, temp;
+    scanf("%d %d", &a, &b);
+    temp = a;
+    a = b;
+    b = temp;
+    printf("%d %d", a, b);
+    return 0;
+}
+// 17. Swap without third variable
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+    a = a + b;
+    b = a - b;
+    a = a - b;
+    printf("%d %d", a, b);
+    return 0;
+}
+// 18. Typecasting
+#include <stdio.h>
+int main() {
+    int a = 10, b = 3;
+    float result = (float)a / b;
+    printf("%.2f", result);
+    return 0;
+}
+// 19. 4 digit random number
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+int main() {
+    srand(time(0));
+    int num = rand() % 9000 + 1000;
+    printf("%d", num);
+    return 0;
+}
+// 20. Quadratic roots
+#include <stdio.h>
+#include <math.h>
+int main() {
+    float a, b, c, d, r1, r2;
+    scanf("%f %f %f", &a, &b, &c);
+    d = b*b - 4*a*c;
+    if(d >= 0) {
+        r1 = (-b + sqrt(d)) / (2*a);
+        r2 = (-b - sqrt(d)) / (2*a);
+        printf("%.2f %.2f", r1, r2);
+    }
+    return 0;
+}
+// 21. Math expressions
+#include <stdio.h>
+#include <math.h>
+int main() {
+    double x = 2.0;
+    printf("%.2f %.2f %.2f", sqrt(x), pow(x,3), log(x));
+    return 0;
+}
+// 22. Check even (true/false)
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n % 2 == 0)
+        printf("true");
+    else
+        printf("false");
+    return 0;
+}
+// 23. Check even
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n % 2 == 0)
+        printf("Even");
+    else
+        printf("Not Even");
+    return 0;
+}
+// 24. Even or odd
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+    return 0;
+}
+// 25. Even or odd without %
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if((n & 1) == 0)
+        printf("Even");
+    else
+        printf("Odd");
+    return 0;
+}
+// 26. Greatest of two numbers
+#include <stdio.h>
+int main() {
+    int a,b;
+    scanf("%d %d",&a,&b);
+    if(a > b)
+        printf("%d",a);
+    else
+        printf("%d",b);
+    return 0;
+}
+// 27. Minimum of two numbers
+#include <stdio.h>
+int main() {
+    int a,b;
+    scanf("%d %d",&a,&b);
+    if(a < b)
+        printf("%d",a);
+    else
+        printf("%d",b);
+    return 0;
+}
+// 28. Check positive
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n > 0)
+        printf("Positive");
+    else
+        printf("Not Positive");
+    return 0;
+}
+// 29. Positive or negative
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n >= 0)
+        printf("Positive");
+    else
+        printf("Negative");
+    return 0;
+}
+// 30. Even or odd using conditional operator
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    (n % 2 == 0) ? printf("Even") : printf("Odd");
+    return 0;
+}
+// 31. if-else example
+#include <stdio.h>
+int main() {
+    int n;
+    scanf("%d",&n);
+    if(n > 10)
+        printf("Greater");
+    else
+        printf("Smaller or Equal");
+    return 0;
+}
+// 32. Student pass check
+#include <stdio.h>
+int main() {
+    int m1, m2, m3;
+    scanf("%d %d %d",&m1,&m2,&m3);
+    if(m1>=35 && m2>=35 && m3>=35)
+        printf("true");
+    else
+        printf("false");
+    return 0;
+}
+// 33. Withdrawal (nested if)
+#include <stdio.h>
+int main() {
+    int balance=1000, amount;
+    scanf("%d",&amount);
+    if(amount <= balance) {
+        if(amount % 100 == 0) {
+            balance -= amount;
+            printf("%d", balance);
+        } else {
+            printf("Invalid Amount");
+        }
+    } else {
+        printf("Insufficient Balance");
+    }
+    return 0;
+}
+// 34. Vowel check
+#include <stdio.h>
+int main() {
+    char ch;
+    scanf(" %c",&ch);
+    if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
+       ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+        printf("Vowel");
+    else
+        printf("Not Vowel");
+    return 0;
+}
+// 35. Grade system
+#include <stdio.h>
+int main() {
+    int m;
+    scanf("%d",&m);
+    if(m>=90)
+        printf("A");
+    else if(m>=75)
+        printf("B");
+    else if(m>=50)
+        printf("C");
+    else
+        printf("Fail");
+    return 0;
+}
+// 36. ATM application
+#include <stdio.h>
+int main() {
+    int choice, balance=1000, amount, pin=1234, newpin, inputpin;
+    scanf("%d",&inputpin);
+    if(inputpin==pin) {
+        scanf("%d",&choice);
+        if(choice==1) {
+            scanf("%d",&amount);
+            balance += amount;
+            printf("%d",balance);
+        } else if(choice==2) {
+            scanf("%d",&amount);
+            if(amount<=balance) {
+                balance -= amount;
+                printf("%d",balance);
+            }
+        } else if(choice==3) {
+            printf("%d",balance);
+        } else if(choice==4) {
+            scanf("%d",&newpin);
+            pin=newpin;
+            printf("PIN Changed");
+        }
+    } else {
+        printf("Wrong PIN");
+    }
+    return 0;
+}
+// 37. While 1 to 10
+#include <stdio.h>
+int main() {
+    int i=1;
+    while(i<=10) {
+        printf("%d ",i);
+        i++;
+    }
+    return 0;
+}
+// 38. Do-while 1 to 10
+#include <stdio.h>
+int main() {
+    int i=1;
+    do {
+        printf("%d ",i);
+        i++;
+    } while(i<=10);
+    return 0;
+}
+// 39. For 1 to 10
+#include <stdio.h>
+int main() {
+    int i;
+    for(i=1;i<=10;i++) {
+        printf("%d ",i);
+    }
+    return 0;
+}
+// 40. Range using while
+#include <stdio.h>
+int main() {
+    int start, end;
+    scanf("%d %d",&start,&end);
+    while(start<=end) {
+        printf("%d ",start);
+        start++;
+    }
+    return 0;
+}
